@@ -1,3 +1,13 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+
+# Local competition data and predictions
+/music-hits-2026.zip
+/music-hits-2026/
+/data/
+/train.csv
+/test.csv
+/sample_submission.csv
+/submission.csv
+/original/
